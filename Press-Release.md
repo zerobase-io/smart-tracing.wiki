@@ -1,5 +1,5 @@
-### Zerobase: Infection Tracing Technology
-### FOR IMMEDIATE DISSEMINATION TO LOCAL GOVERNMENT AND COMMUNITY OFFICIALS 
+## ### Zerobase: Infection Tracing Technology
+**FOR IMMEDIATE DISSEMINATION TO LOCAL GOVERNMENT AND COMMUNITY OFFICIALS **
 
 Zerobase is a smart tracing technology to identify individuals in our communities who have interacted with someone with COVID-19. Zerobase is simple, free, fast, anonymous, and ready to deploy. Email info@zerobase.io to get set up in seconds.
 
