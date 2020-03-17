@@ -18,4 +18,7 @@ We believe our solution is an effective compromise. We allow public health agenc
 
 ### How you can help
 
+If you want to volunteer please fill out this Google Sheet:
+https://docs.google.com/spreadsheets/d/1zCCdLi4jRecI9HlJYk3SqoQ-Md62TB2ub3Hgwgq6LYU/edit#gid=0
+
 The product is stable and the system is up and running. Our biggest need is outreach, deployment and getting the word out there. Anyone with a smartphone can deploy our system in their communities immediately. We're discussing with local governments in Germany on deployment across businesses, high contact points (Churches, Grocery Stores, Pharmacies), and high risk points (Doctor's Offices, Hospitals). We estimate even deployment (putting up a QR code) at only the latter two categories would enroll (users automatically enrolled at first scan) 65% of the community population and significantly reduce the trace burden.
