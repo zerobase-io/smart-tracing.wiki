@@ -10,7 +10,7 @@ https://docs.google.com/spreadsheets/d/1zCCdLi4jRecI9HlJYk3SqoQ-Md62TB2ub3Hgwgq6
 
 We are a group of volunteers building open source tools to enable virtual resources for public health to fight back against covid-19 in the face of diminishing physical resources. 
 
-1. Our core product is Smart Tracing. 
+Our core product is ** Smart Tracing** 
 2. We enable communities to quickly set up and deploy a QR system at locations in under 5 seconds. 
 3. This establishes a framework that allows users to check-in by scanning each QR before entering a participating location. 
 4. Our UI enables users on scan to automatically enroll without the need to signup, install an app, or visit a website - all in under one second. 
