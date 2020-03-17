@@ -1,9 +1,10 @@
 Welcome to the Zerobase wiki!
 
 We're in the process of organizing teams and volunteers. Please check back here for regular daily updates!
-If you're here, thank you. If you want to volunteer with our codebase please fill out your availability, email, skills on this Google Spreadsheet:https://docs.google.com/spreadsheets/d/1zCCdLi4jRecI9HlJYk3SqoQ-Md62TB2ub3Hgwgq6LYU/edit#gid=0
+If you're here, thank you. If you want to volunteer with our codebase please fill out your availability, email, skills on this Google Spreadsheet:
+https://docs.google.com/spreadsheets/d/1zCCdLi4jRecI9HlJYk3SqoQ-Md62TB2ub3Hgwgq6LYU/edit#gid=0
 
-We will be sending Github Org invites daily to new spreadsheet entries, please stay tuned.
+`We will be sending Github Org invites daily to new spreadsheet entries, please stay tuned.`
 
 ## Introduction
 
