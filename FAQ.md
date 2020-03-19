@@ -12,7 +12,7 @@ Yes, Google can track the geo-coordinates of your movements specifically. But th
 
 1. They do not necessarily have all data on who intersected with your location. While they might have huge coverage (Android phones, Google maps), there will be a few that intersect at your location which would slip through the trace coverage. Zerobase is different in the sense that all users are onboarded immediately at participating locations.
 2. Big data vs. Overwhelming data. It is most likely that your second to second geocoordinates are not of interest to public health agencies. For example, if you walked out into the woods alone, from a public health perspective that might not be entirely relevant. The Zerobase data structure of location-based “check-ins” is much more manageable and “query-able” than full geolocation history.
-3. Google may not have a direct line of communication to everyone who may have been exposed. Having this direct notification system will be key.
+3. Google may not have a direct line of communication to everyone who may have been exposed. Having this direct notification system will be key. All users onboard with notifications through Zerobase.
 4. TLDR; Too much data, too much computation and a few might slip through the cracks breaking virtual containment estimates
 
 The major drawback and differentiator is most likely privacy. The problem becomes compounded when we start to involve HIPPA GDPR, etc. Similar measures were proposed in Germany to request geo coordinate historical data from telecommunications providers, however, there has been significant push back.
