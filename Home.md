@@ -1,6 +1,6 @@
 Welcome to the Zerobase wiki!
 
-We're working hard to beat coronavirus. If you want to join our team of volunteers, please join us on [Slack](https://necsi-edu.slack.com/join/shared_invite/zt-cu5215sg-63h4A7uCy~ehDsrfAIJ~_Q)! And head on over to #zerobase.
+We're working hard to beat coronavirus. If you want to join our team of volunteers, please join us on [Slack](https://join.slack.com/t/zerobasegroup/shared_invite/zt-cqphcpkm-ZfNOkJBILfIQa~wnHwfLYw)! And read the instructions in #general.
 
 ## Introduction
 
