@@ -2,7 +2,7 @@
 
 Touch Point Owner Persona
 
-**Facility ** the trusted point where a test result is transferred to an individual. It doesn't mean the testing actually occurred there. It could be a doctor's office or CDC or a lab
+**Facility** the trusted point where a test result is transferred to an individual. It doesn't mean the testing actually occurred there. It could be a doctor's office or CDC or a lab
 
 
 Facility Owner Persona
