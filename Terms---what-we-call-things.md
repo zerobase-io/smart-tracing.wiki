@@ -1,5 +1,15 @@
 **touch point** - A place where an individual has been and can check-in. It doesn't necessarily mean a shop or business, could be a train, for example or meeting with a friend for a walk.
 
+Touch Point Owner Persona
+
 **Facility ** the trusted point where a test result is transferred to an individual. It doesn't mean the testing actually occurred there. It could be a doctor's office or CDC or a lab
 
+
+Facility Owner Persona
+
+Public Health Persona
+
 **Individual** A person who is tracking their  movements at touch points or have visited facilities
+
+Individual Persona
+- Can be broken down further.
