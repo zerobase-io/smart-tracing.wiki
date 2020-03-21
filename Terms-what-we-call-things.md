@@ -2,7 +2,7 @@
 A place where an individual has been and can check-in. It doesn't necessarily mean a shop or business, could be a train, for example or meeting with a friend for a walk.
 
 ### Touchpoint Owner Persona
-Shop owner, responsible person for ensuring staff print out scans, explaining the system and ensuring compliance.
+Site/business owner, responsible person for ensuring staff print out scans, explaining the system and ensuring compliance.
 
 ### Touchpoint Admin
 Operator/clerk. The person who oversees the scanning of an Individual's phone, or scans the Individual's physical QR code (no phone use case).
