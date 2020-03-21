@@ -5,7 +5,7 @@ A place where an individual has been and can check-in. It doesn't necessarily me
 Site/business owner, responsible person for ensuring staff print out scans, explaining the system and ensuring compliance.
 
 ### Touchpoint Admin
-Operator/clerk. The person who oversees the scanning of an Individual's phone, or scans the Individual's physical QR code (no phone use case: see [Dependant](https://github.com/zerobase-io/smart-tracing/wiki/Terms-what-we-call-things/_edit#dependant)).
+Operator/clerk. The person who oversees the scanning of an Individual's phone, or scans the Individual's physical QR code (no phone use case: see [Dependant](https://github.com/zerobase-io/smart-tracing/wiki/Terms-what-we-call-things/#dependant)).
 
 ### Facility
 The trusted point where a test result is transferred to an Individual. Not necessarily where the testing actually occurred. It could be a doctor's office, CDC or a lab.
