@@ -24,6 +24,7 @@ A person who scans at facilities and touchpoints and has an exposure score
 An organisation who implements the zerobase platform into their community and manages outcomes
 
 **Public Health Official**
-
+A person who coordinates community roll-out of ZBV
+A person who runs reports to take action on outcomes known from ZB
 
 
