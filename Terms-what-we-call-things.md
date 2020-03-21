@@ -22,8 +22,11 @@ A person who is tracking their movements at Touch Points and/or has visited a Fa
 ### Individual Persona
 A person who scans at Facilities and Touch Points and has an exposure score.
 
-### Public Health Organisation
-An organisation who implements the Zerobase platform into their community and manages outcomes.
+### Public Health Organisation (Active)
+An organisation who implements the Zerobase platform into their community and manages outcomes. Will likely publicly endorse through branding/white-labeling.
+
+### Public Health Organisation (Passive)
+An organisation who promotes the Zerobase platform, but not in an offical capacity. Will likely not publicly endorse.
 
 ### Public Health Representative
 A representative of a Public Health Organisation. A person who coordinates community roll-out of ZBV A person who runs reports to take action on outcomes known from ZB.
