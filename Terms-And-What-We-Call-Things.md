@@ -20,7 +20,7 @@ Facility manager. Broadly responsible for managing individual COVID-19 testing a
 Person who ensures individuals scan a code upon entering a facility. Could be a clerk or medic.
 
 ### Dependent
-A person who depends on individuals to manage their physical QR codes and informs them on notifications (children, some senior citizens, those without smart phones).
+A person who depends on others to manage their physical QR codes and inform them of notifications (children, some senior citizens, those without smart phones).
 
 ### Public Health Organization (Active)
 An organization that implements the Zerobase platform into their community and manages outcomes.
