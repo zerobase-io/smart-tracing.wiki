@@ -1,6 +1,9 @@
 ### Individual
 An anonymous single person with access to one or more devices that can use Zerobase.
 
+### Individual (Guardian)
+An anonymous single person with access to one or more devices that can use Zerobase. Manages multiple QR codes, acting as a guardian to one or more [dependents](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things/#dependent).
+
 ### Touchpoint
 A single point where an individual can check in via Zerobase. While brick and mortar locations like shops, businesses, churches, and pharmacies are all touchpoints, touchpoints may also be mobile. For example, a touchpoint could be a bus or a train. Another individual can even be a touchpoint- just think about meeting a friend for a walk.
 
