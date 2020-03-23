@@ -1,6 +1,6 @@
 ## Backend
-* Kotlin
-* Neo4j (GraphDB)
+* Kotlin/Dropwizard
+* Neo4j
 * Typescript
 * Node.js/Express
 * Firebase
