@@ -1,6 +1,6 @@
 Plain road map
 
-## **V1 Sprint**  Health authorities can monitor and respond to localised spread. Deployable solution to facilities, touchpoints and individuals - with instructions.
+## **V1 Sprint**  Health authorities can monitor and respond to localised spread with individual tracing.
 
 5 day sprint. _Deployed by Friday 27th March_
 
@@ -10,7 +10,7 @@ Plain road map
 * documentation, instructions
 
 
-## **V2 Sprint** Individuals and health authorities can receive notifications - and thus take action more quickly. Facilities can onboard without manual authentication. Onboarding is intuitive with step-by-step guides for avg reading level
+## **V2 Sprint** Individuals and health authorities can receive notifications. Facilities self-serve with ease.
  
 5 day sprint. _ Deployed live by April 3rd_
 
