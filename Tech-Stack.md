@@ -1,20 +1,16 @@
-# cloud
-Heroku
-
 ## Backend
-Firebase
-MongoDB
-RestAPI
-Neo4j Graph platform
-Node.js 
+* Kotlin
+* Neo4j (GraphDB)
+* Typescript
+* Node.js/Express
+* Firebase
+* Heroku
+* Docker
 
-## FrontEnd
-HTML
-Express
-JavaScript,
- typescript 
+## Frontend
+* HTML
+* JavaScript
+* Typescript
 
-
-IOS/Android
-Flutter
-Java/swift
+iOS/Android
+* Dart/Flutter
