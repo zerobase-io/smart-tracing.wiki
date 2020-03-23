@@ -29,7 +29,7 @@ Features
 * functional redundancy, 
 * enhanced training materials, 
 * chatbot support
-*  
+*  Basic level of prediction
 5 day sprint _Deployed live by April 10th_
 
  
