@@ -12,7 +12,7 @@ Plain road map
 
 ## **V2 Sprint** : Individuals and health authorities can receive notifications. Facilities self-serve with ease.
  
-5 day sprint. _ Deployed live by April 3rd_
+5 day sprint. _Deployed live by April 3rd_
 
 Features
 * Individuals receive notifications by SMS and when they visit site on their phone
