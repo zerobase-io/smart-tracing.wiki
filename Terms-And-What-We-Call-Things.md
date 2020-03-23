@@ -15,6 +15,7 @@ The person who oversees the scanning of an individual's phone, or scans the indi
 
 ### Facility
 A trusted point where a test can be performed or verified, or a lab where a test result is calculated. Not necessarily where the testing actually occurred. It could be a doctor's office, a lab, or a mobile/roadside testing center.
+A facility can be managed by a facility organization. E.g. a health care provider or county health department. Org:facility 1:many
 
 ### Facility Owner
 Facility manager. Broadly responsible for managing individual COVID-19 testing and reporting. Depending on what the facility is, this person may also be responsible for scanning tests results, linking back to an anonymous individual's profile.
@@ -22,8 +23,14 @@ Facility manager. Broadly responsible for managing individual COVID-19 testing a
 ### Facility Operator
 Person who ensures individuals scan a code upon entering a facility. Could be a clerk or medic.
 
+## Facility Organization
+An organization that oversees one or more facilities
+
+
 ### Dependent
 A person who depends on others to manage their physical QR codes and inform them of notifications (children, some senior citizens, those without smart phones).
+
+
 
 ### Public Health Organization (Active)
 An organization that implements the Zerobase platform into their community and manages outcomes.
