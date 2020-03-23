@@ -14,7 +14,7 @@ Plain road map
 ## **V2 Sprint**
 V2 Sprint: Individuals and health authorities can receive notifications - and thus take action more quickly. Facilities can onboard without manual authentication. Onboarding is intuitive with step-by-step guides for avg reading level
 
-5 day sprint._ Deployed live by April 3rd_
+5 day sprint. _ Deployed live by April 3rd_
 
 Features
 Individuals receive notifications by SMS and when they visit site on their phone
