@@ -5,7 +5,7 @@ Plain road map
 5 day sprint. _Deployed by Friday 27th March_
 
 ### Features
-* Facilty onboard and scan, 
+* Facility onboard and scan, 
 * Health authority onboard and reporting, 
 * documentation, instructions
 
