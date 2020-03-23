@@ -21,9 +21,15 @@ Features
 * Support platform + people to handle scale
 * Enhanced onboarding and instructions
 
+
 ## V3 Sprint: Can be deployed internationally at scale
-Internationalisation, enhanced reporting, enhanced individualised recommendations, functional redundancy, enhanced training materials, chatbot support
- 
+* Internationalisation, 
+* enhanced reporting, 
+* enhanced individualised recommendations, 
+* functional redundancy, 
+* enhanced training materials, 
+* chatbot support
+*  
 5 day sprint _Deployed live by April 10th_
 
  
