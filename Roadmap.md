@@ -20,6 +20,7 @@ Features
 * Mobile apps for displaying refreshed QR code for indiv scanning
 * Support platform + people to handle scale
 * Enhanced onboarding and instructions
+* Self reporting
 
 
 ## V3 Sprint: Can be deployed internationally at scale
