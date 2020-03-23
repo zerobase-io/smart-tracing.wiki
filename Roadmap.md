@@ -23,7 +23,7 @@ Features
 
 
 ## V3 Sprint: Can be deployed internationally at scale
-* Internationalisation, 
+* Localization, 
 * enhanced reporting, 
 * enhanced individualised recommendations, 
 * functional redundancy, 
