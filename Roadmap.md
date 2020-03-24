@@ -15,7 +15,7 @@ Here are some ways the world will interact with Zerobase based on use case
 3. For sites verified as a facility, each site gets many (up to discretion of each facility) unique QR codes for each patient 
 4. For sites that are community touchpoints, each site gets a unique QR code as a touchpoint
 ```
-### Individual On-boarding 
+#### Individual On-boarding 
 * User: Individuals 
 * Action: Individuals can go to [zerobase](https://zerobase.io/) on their mobile phone and register their device 
 
