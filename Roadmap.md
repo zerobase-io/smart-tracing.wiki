@@ -14,8 +14,8 @@ Here are some ways the world will interact with Zerobase based on use case. In g
 * User: [Touchpoint Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-owner), [Facility Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-owner), [Facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility), [Touchpoint](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint)
 * Flow: 
 
-1. Indicate if an organization has multiple sites (a.k.a. locations) and if they have at least one testing 
-facility. An example of an organization could have multiple sites as an incorporated entity, have a singular site representing a mom and pop shop, and/or be a [facility organization](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-organization)
+1. Indicate if an organization has multiple sites (a.k.a. locations or [touchpoints](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint)) and if they have at least one site classified as a 
+[facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility) for testing purposes. For example, an organization could have multiple sites/touchpoints as an incorporated entity, have a singular site/touchpoint representing a mom and pop shop, and/or be a [facility organization](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-organization) with multiple sites where at least one is a facility.
 2. If an organization indicates at least one testing facility, they are considered a [facility organization](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-organization) and will be asked to provide contact information, attending physician, and other identifiers for each facility. 
 There will be manual verification to vet the facility/facilities. 
 3. For sites verified as a facility, each site gets many (up to discretion of each facility) 
