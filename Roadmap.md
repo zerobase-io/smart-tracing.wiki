@@ -14,9 +14,10 @@ Here are some ways the world will interact with Zerobase based on use case. In g
 * User: Touchpoint Owners, Facility Owners 
 * Flow: 
 ```
-1. Indicate if an organization has multiple sites and if they have at least one testing facility
-2. If an organization indicates at least one testing facility, they will provide contact information, 
-attending physician, and other identifiers for each facility. 
+1. Indicate if an organization has multiple sites and if they have at least one testing 
+facility
+2. If an organization indicates at least one testing facility, they will provide contact 
+information, attending physician, and other identifiers for each facility. 
 There will be manual verification to vet the facility/facilities. 
 3. For sites verified as a facility, each site gets many (up to discretion of each facility) 
 unique QR codes for each patient 
