@@ -1,4 +1,3 @@
-## Individuals
 ### Individual
 An anonymous single person with access to one or more devices that can use Zerobase.
 
@@ -9,21 +8,24 @@ An anonymous single person with access to one or more devices that can use Zerob
 A person who depends on others to manage their physical QR codes and inform them of notifications (children, some senior citizens, those without smart phones).
 
 ## Organizations
-An organization manages one or more entities. Touchpoints and facilities are types of organizations.
+An organization manages one or more sites or facilities.
 
-### Touchpoint Orginzation
-A type of organization which manages one or more touchpoints.
-
+ 
 ### Touchpoint
-A single point where an individual can check in via Zerobase. While brick and mortar locations like shops, businesses, churches, and pharmacies are all touchpoints, touchpoints may also be mobile. For example, a touchpoint could be a bus or a train. Another individual can even be a touchpoint- just think about meeting a friend for a walk.
+A QR code or equivalent that can be in a testing centre, a store etc, another person's QR code.
+It's what an individual would scan to indicate they are at a location.
 
-### Touchpoint Owner
-Owner of business, facility manager, or other director of the organization associated with the touchpoint. This is the person responsible for ensuring staff present scans to entering individuals, explain the system, and encourage compliance.
 
-### Touchpoint Operator
+### Site
+A place where a touchpoint can be found. A site has a location (if not mobile), type, owner etc.
+
+### Site Owner
+Owner of business, facility manager, or other director of the organization associated with the site. This is the person responsible for ensuring staff present scans to entering individuals, explain the system, and encourage compliance.
+
+### Site Operator
 The person who oversees the scanning of an individual's phone, or scans the individual's physical QR code (no phone use case: see [Dependant](https://github.com/zerobase-io/smart-tracing/wiki/Terms-what-we-call-things/#dependant)).
 
-### Facility Orginzation
+### Facility Organization
 A type of organization which manages one or more facilities.
 
 ### Facility
