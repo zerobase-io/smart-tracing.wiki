@@ -5,7 +5,11 @@ Plain road map
 5 day sprint. _Deployed by Friday 27th March_
 
 ### Features 
-Here are some ways the world will interact with Zerobase based on use case
+Here are some ways the world will interact with Zerobase based on use case. In general, v1 will focus on: 
+* Facility onboard and scan, 
+* Health authority onboard and reporting, 
+* documentation, instructions
+
 #### Organization On-boarding 
 * User: Touchpoint Owners, Facility Owners 
 * Flow: 
@@ -26,9 +30,6 @@ Here are some ways the world will interact with Zerobase based on use case
 * User: Individual, [Facility Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator)
 * Action: A [facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility) and facility operator provides each individual an intake form as part of their process. The facility also has a Zerobase QR Code attached at the end. This is a unique, anonymous code and white labeled by the facility name as in they have their own instance of Zerobase (is there a better way to explain this?) (ex: a white label such as Westchester County Public Health) 
 
-* Facility onboard and scan, 
-* Health authority onboard and reporting, 
-* documentation, instructions
 
 
 ## **V2 Sprint** : Individuals and health authorities can receive notifications. Facilities self-serve with ease.
