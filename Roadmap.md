@@ -23,20 +23,26 @@ There will be manual verification to vet the facility/facilities.
 unique QR codes for each patient. An [facility organization](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-organization) is one that oversees many facilities.
 4. For sites that are community [touchpoints](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint), each site gets a unique QR code as a touchpoint
 
-![org on board flow chart](https://www.freepik.com/free-vector/coming-soon-message-illuminated-with-light-projector_1529250.htm#page=1&query=coming%20soon&position=0)
+![Organization On-boarding flow chart place holder -- coming soon](https://www.freepik.com/free-vector/coming-soon-message-illuminated-with-light-projector_1529250.htm#page=1&query=coming%20soon&position=0)
 
 #### Individual On-boarding 
 * User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual)
 * Flow: Individuals can go to [zerobase](https://zerobase.io/) on their mobile phone and register their device 
 
+![Individual On-boarding flow chart place holder -- coming soon](https://www.freepik.com/free-vector/coming-soon-message-illuminated-with-light-projector_1529250.htm#page=1&query=coming%20soon&position=0)
+
 #### Scan QR Code Provided by a Touchpoint 
 * User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual), [Touchpoint Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-operator)
 * Flow: Zerobase.io helps individuals scan a QR Code when they walk into a place that is considered a [touchpoint](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint) (ex: Churches, businesses, shops, etc). This may also involve touchpoint operators who can help ensure scans by individuals. 
+
+![Touchpoint Scan flow chart place holder -- coming soon](https://www.freepik.com/free-vector/coming-soon-message-illuminated-with-light-projector_1529250.htm#page=1&query=coming%20soon&position=0)
+
+
 #### Scan QR Code Provided by a Facility
 * User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual), [Facility Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator)
 * Flow: A [facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility) and [facility operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator) provides each individual an intake form as part of their process. The facility also has a Zerobase QR Code attached at the end. This is a unique, anonymous code and white labeled by the facility name as in they have their own instance of [Zerobase](https://zerobase.io) (is there a better way to explain this?) (ex: a white label such as Westchester County Public Health) 
 
-
+![Facility Scan flow chart place holder -- coming soon](https://www.freepik.com/free-vector/coming-soon-message-illuminated-with-light-projector_1529250.htm#page=1&query=coming%20soon&position=0)
 
 ## **V2 Sprint** : Individuals and health authorities can receive notifications. Facilities self-serve with ease.
  
