@@ -11,7 +11,7 @@ Here are some ways the world will interact with Zerobase based on use case. In g
 * documentation, instructions
 
 #### Organization On-boarding 
-* User: [Touchpoint Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-owner), [Facility Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-owner)
+* User: [Touchpoint Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-owner), [Facility Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-owner), [Facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility), [Touchpoint](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint)
 * Flow: 
 
 1. Indicate if an organization has multiple sites (a.k.a. locations) and if they have at least one testing 
