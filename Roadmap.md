@@ -25,11 +25,11 @@ unique QR codes for each patient. An [facility organization](https://github.com/
 
 #### Individual On-boarding 
 * User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual)
-* Action: Individuals can go to [zerobase](https://zerobase.io/) on their mobile phone and register their device 
+* Flow: Individuals can go to [zerobase](https://zerobase.io/) on their mobile phone and register their device 
 
 #### Scan QR Code Provided by a Touchpoint 
 * User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual), [Touchpoint Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-operator)
-* Action: Zerobase.io helps individuals scan a QR Code when they walk into a place that is considered a [touchpoint](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint) (ex: Churches, businesses, shops, etc). This may also involve touchpoint operators who can help ensure scans by individuals. 
+* Flow: Zerobase.io helps individuals scan a QR Code when they walk into a place that is considered a [touchpoint](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint) (ex: Churches, businesses, shops, etc). This may also involve touchpoint operators who can help ensure scans by individuals. 
 #### Scan QR Code Provided by a Facility
 * User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual), [Facility Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator)
 * Action: A [facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility) and [facility operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator) provides each individual an intake form as part of their process. The facility also has a Zerobase QR Code attached at the end. This is a unique, anonymous code and white labeled by the facility name as in they have their own instance of [Zerobase](https://zerobase.io) (is there a better way to explain this?) (ex: a white label such as Westchester County Public Health) 
