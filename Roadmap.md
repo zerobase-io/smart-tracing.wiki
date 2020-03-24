@@ -11,28 +11,28 @@ Here are some ways the world will interact with Zerobase based on use case. In g
 * documentation, instructions
 
 #### Organization On-boarding 
-* User: Touchpoint Owners, Facility Owners 
+* User: [Touchpoint Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-owner), [Facility Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-owner)
 * Flow: 
 ```
 1. Indicate if an organization has multiple sites and if they have at least one testing 
 facility
-2. If an organization indicates at least one testing facility, they will provide contact 
+2. If an organization indicates at least one testing facility, they will be asked to provide contact 
 information, attending physician, and other identifiers for each facility. 
 There will be manual verification to vet the facility/facilities. 
 3. For sites verified as a facility, each site gets many (up to discretion of each facility) 
-unique QR codes for each patient 
-4. For sites that are community touchpoints, each site gets a unique QR code as a touchpoint
+unique QR codes for each patient. An [facility organization](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-organization) is one that oversees many facilities.
+4. For sites that are community [touchpoints](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint), each site gets a unique QR code as a touchpoint
 ```
 #### Individual On-boarding 
-* User: Individuals 
+* User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual)
 * Action: Individuals can go to [zerobase](https://zerobase.io/) on their mobile phone and register their device 
 
 #### Scan QR Code Provided by a Touchpoint 
-* User: Individual, [Touchpoint Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-operator)
+* User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual), [Touchpoint Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-operator)
 * Action: Zerobase.io helps individuals scan a QR Code when they walk into a place that is considered a [touchpoint](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint) (ex: Churches, businesses, shops, etc). This may also involve touchpoint operators who can help ensure scans by individuals. 
 #### Scan QR Code Provided by a Facility
-* User: Individual, [Facility Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator)
-* Action: A [facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility) and facility operator provides each individual an intake form as part of their process. The facility also has a Zerobase QR Code attached at the end. This is a unique, anonymous code and white labeled by the facility name as in they have their own instance of Zerobase (is there a better way to explain this?) (ex: a white label such as Westchester County Public Health) 
+* User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual), [Facility Operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator)
+* Action: A [facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility) and [facility operator](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-operator) provides each individual an intake form as part of their process. The facility also has a Zerobase QR Code attached at the end. This is a unique, anonymous code and white labeled by the facility name as in they have their own instance of [Zerobase](https://zerobase.io) (is there a better way to explain this?) (ex: a white label such as Westchester County Public Health) 
 
 
 
