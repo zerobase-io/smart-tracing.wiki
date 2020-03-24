@@ -13,7 +13,7 @@ Here are some ways the world will interact with Zerobase based on use case. In g
 #### Organization On-boarding 
 * User: [Touchpoint Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-owner), [Facility Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-owner)
 * Flow: 
-```
+
 1. Indicate if an organization has multiple sites and if they have at least one testing 
 facility
 2. If an organization indicates at least one testing facility, they will be asked to provide contact 
@@ -22,7 +22,7 @@ There will be manual verification to vet the facility/facilities.
 3. For sites verified as a facility, each site gets many (up to discretion of each facility) 
 unique QR codes for each patient. An [facility organization](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-organization) is one that oversees many facilities.
 4. For sites that are community [touchpoints](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint), each site gets a unique QR code as a touchpoint
-```
+
 #### Individual On-boarding 
 * User: [Individual](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#individual)
 * Action: Individuals can go to [zerobase](https://zerobase.io/) on their mobile phone and register their device 
