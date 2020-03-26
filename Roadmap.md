@@ -57,6 +57,7 @@ Features
 
 
 ## V3 Sprint: Can be deployed internationally at scale
+Date 2-4 weeks
 * Localization, 
 * enhanced reporting, 
 * enhanced individualised recommendations, 
