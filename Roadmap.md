@@ -65,6 +65,6 @@ Date 2-4 weeks
 * enhanced training materials, 
 * chatbot support
 *  Basic level of prediction
-5 day sprint _Deployed live by April 10th_
+5 day sprint _Deployed live by April 15-30th_
 
  
