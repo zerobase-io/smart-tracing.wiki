@@ -1,10 +1,10 @@
 Welcome to the Zerobase wiki!
 
-We're working hard to beat coronavirus. If you want to join our team of volunteers, please join us on [Slack](https://join.slack.com/t/zerobasegroup/shared_invite/zt-cqphcpkm-ZfNOkJBILfIQa~wnHwfLYw)! And read the instructions in #general.
+We're working hard to beat the spread of COVID-19. If you want to join our team of volunteers, please join us on [Slack](https://join.slack.com/t/zerobasegroup/shared_invite/zt-cqphcpkm-ZfNOkJBILfIQa~wnHwfLYw)! And read the instructions in #general.
 
 ## Introduction
 
-We are a group of volunteers building open source tools to enable virtual resources for public health to fight back against covid-19 in the face of diminishing physical resources. 
+We are a group of volunteers building open source tools to enable virtual resources for public health to fight back against COVID-19 in the face of diminishing physical resources. 
 
 Our core product is **Smart Tracing:**
 1. This application enables communities to quickly set up and deploy a QR system at locations in under one minute. 
@@ -12,7 +12,7 @@ Our core product is **Smart Tracing:**
 3. Our UI enables users on scan to automatically enroll without the need to signup, install an app, or visit a website - in under one second. 
 4. If an individual tests positive we enable public health agencies to quickly query the intersections of individuals to trace past exposure in a way that's private and effective. If an individual would like to be notified if they may have been exposed, we can also let them know or ask the public health authorities to get in touch with them. In this way, Zerobase helps people keep their families and communities safe.
 
-This in turn enables individualized public health administration at scale. Early deployment of Zerobase to build up a strong check-in repository will make each marginal test extremely powerful - this will be critical in places with resource limitations or limited test kits. This is why our goal is to reach communities and build up this virutal defense before covid-19 with your help.
+This in turn enables individualized public health administration at scale. Early deployment of Zerobase to build up a strong check-in repository will make each marginal test extremely powerful - this will be critical in places with resource limitations or limited test kits. This is why our goal is to reach communities and build up this virutal defense before COVID-19 with your help.
 
 
 
