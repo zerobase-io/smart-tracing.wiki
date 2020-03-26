@@ -43,7 +43,7 @@ unique QR codes for each patient. An [facility organization](https://github.com/
 
 ![Facility Scan flow chart place holder -- coming soon](https://www.freepik.com/free-vector/coming-soon-message-illuminated-with-light-projector_1529250.htm#page=1&query=coming%20soon&position=0)
 
-## **V2 Sprint** : Individuals and health authorities can receive notifications. Facilities self-serve with ease.
+## **V2 Sprint** : Individuals and health authorities can receive notifications. Facilities self-serve with ease. Reporting easier to access.
  
 5 day sprint. _Deployed live by April 3rd_
 
