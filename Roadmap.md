@@ -2,13 +2,13 @@ Plain road map
 
 ## **V1 Sprint**  : Health authorities can monitor and respond to localised spread with individual tracing.
 
-5 day sprint. _Deployed by Friday 27th March_
+5 day sprint. _Deployed by Sat 28th March_
 
 ### Features 
 Here are some ways the world will interact with Zerobase based on use case. In general, v1 will focus on: 
-* Facility onboard and scan, 
+* Facility (testing)  onboard and scan, 
 * Health authority onboard and reporting, 
-* documentation, instructions
+ 
 
 #### Organization On-boarding 
 * User: [Touchpoint Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint-owner), [Facility Owners](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility-owner), [Facility](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#facility), [Touchpoint](https://github.com/zerobase-io/smart-tracing/wiki/Terms-And-What-We-Call-Things#touchpoint)
