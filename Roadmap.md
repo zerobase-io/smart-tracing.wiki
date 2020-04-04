@@ -1,8 +1,11 @@
 Plain road map
 
+## **Manchester Sprint**  : Sites (stores) can be signed up, receive QR codes and welcome pack. 
+
+
 ## **V1 Sprint**  : Health authorities can monitor and respond to localised spread with individual tracing.
 
-5 day sprint. _Deployed by Sat 28th March_
+5 day sprint. 
 
 ### Features 
 Here are some ways the world will interact with Zerobase based on use case. In general, v1 will focus on: 
@@ -45,8 +48,7 @@ unique QR codes for each patient. An [facility organization](https://github.com/
 
 ## **V2 Sprint** : Individuals and health authorities can receive notifications. Facilities self-serve with ease. Reporting easier to access.
  
-5 day sprint. _Deployed live by April 3rd_
-
+5 day sprint.  
 Features
 * Individuals receive notifications by SMS and when they visit site on their phone
 * Self serve authentication for facilities
@@ -56,7 +58,7 @@ Features
 * Self reporting
 
 
-## V3 Sprint: Can be deployed internationally at scale
+## V3 Sprint: Can be deployed internationally 
 Date 2-4 weeks
 * Localization, 
 * enhanced reporting, 
