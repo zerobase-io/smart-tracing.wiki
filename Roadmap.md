@@ -1,6 +1,6 @@
 Plain road map
 
-## **Manchester Sprint**  : Sites (stores) can be signed up, receive QR codes and welcome pack + INternal reporting to measure convesion
+## **Manchester Sprint**  : Sites (stores) can be signed up, receive QR codes and welcome pack + INternal reporting to measure conversion
 Outcome verified we can sign up businesses and measure compliance from individuals
 
 ## Self Declaration sprint ## An individual can report test results or symptoms + internal reporting
