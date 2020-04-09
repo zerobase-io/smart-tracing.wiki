@@ -16,8 +16,10 @@ Outcome: A way to integrate a safe and meaningful way that helps control a poten
 
 
 
-## Other sprints - some of these may initiate earlier##
+## Other sprints/initiatves that will fit into above sprints
  * Localization, 
+* Dependent (Non phone-holder flow)
+* 
 * enhanced reporting, 
 * enhanced individualised recommendations, 
 * functional redundancy, 
