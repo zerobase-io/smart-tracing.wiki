@@ -1,3 +1,5 @@
+All sprints are one week in duration unless otherwise stated.
+
 ## Manchester Sprint
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
 Outcome verified we can sign up businesses and measure compliance from individuals
