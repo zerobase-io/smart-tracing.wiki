@@ -3,7 +3,8 @@ Plain roadmap
 **Manchester Sprint**  : Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
 Outcome verified we can sign up businesses and measure compliance from individuals
 
-Self Declaration sprint ## An individual can report test results or symptoms + internal reporting
+## Self Declaration Sprint
+An individual can report test results or symptoms + internal reporting
 Outcome: People can report their symptoms or test results so that individuals can be potentially notified
 
 Notification Sprint ##  A way to safely communicate via Public Health officials
