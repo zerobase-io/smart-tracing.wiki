@@ -1,5 +1,3 @@
-Plain roadmap
-
 ## Manchester Sprint
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
 Outcome verified we can sign up businesses and measure compliance from individuals
@@ -18,8 +16,6 @@ Outcome ZB consumes test results as soon as known
 
 ## Modeling/dashboard
 Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisations and dashboards. 
-
-
 
 
 ## Other sprints/initiatives that will fit into above sprints
