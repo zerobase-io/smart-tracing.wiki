@@ -4,6 +4,7 @@ Outcome verified we can sign up businesses and measure compliance from individua
 
 ## Self Declaration Sprint (ONGOING)
 An individual can report test results or symptoms + internal reporting
+
 Outcome: People can report their symptoms or test results so that individuals can be potentially notified
 
 ## Notification Sprint
