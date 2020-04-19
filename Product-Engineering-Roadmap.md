@@ -1,3 +1,5 @@
+Core product backlog: https://github.com/orgs/zerobase-io/projects/5
+
 ## ~Manchester Sprint~ (DONE)
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
 Outcome verified we can sign up businesses and measure compliance from individuals
