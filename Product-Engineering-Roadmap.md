@@ -7,7 +7,8 @@ An individual can report test results or symptoms + internal reporting
 Outcome: People can report their symptoms or test results so that individuals can be potentially notified
 
 ## Notification Sprint
-A way to safely communicate via Public Health officials
+A way to safely communicate exposures via Public Health officials
+
 Outcome: A way to integrate a safe and meaningful way that helps control a potential outbreak when a person has been infected and has had interactions. 
 
 ## Test facility / Lab/ Sprint
