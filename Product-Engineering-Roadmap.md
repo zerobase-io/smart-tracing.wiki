@@ -1,10 +1,10 @@
 All sprints are one week in duration unless otherwise stated.
 
-## Manchester Sprint
+## ~Manchester Sprint~ (DONE)
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
 Outcome verified we can sign up businesses and measure compliance from individuals
 
-## Self Declaration Sprint
+## Self Declaration Sprint (ONGOING)
 An individual can report test results or symptoms + internal reporting
 Outcome: People can report their symptoms or test results so that individuals can be potentially notified
 
