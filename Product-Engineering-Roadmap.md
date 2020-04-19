@@ -11,9 +11,10 @@ A way to safely communicate exposures via Public Health officials
 
 Outcome: A way to integrate a safe and meaningful way that helps control a potential outbreak when a person has been infected and has had interactions. 
 
-## Test facility / Lab/ Sprint
-A way to integrate tests from facilities or labs or tbd
-Outcome ZB consumes test results as soon as known
+## Test Facility Sprint
+A way to integrate tests from facilities or labs into our systems.
+
+Outcome: ZB consumes test results as soon as known.
 
 ## Modeling/dashboard
 Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisations and dashboards. 
