@@ -1,4 +1,6 @@
-Core product backlog (product and engineering task list): https://github.com/orgs/zerobase-io/projects/5
+Core product backlog (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
+
+Hit #zerobase-product for any questions
 
 ## ~Manchester Goal~ (DONE)
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
