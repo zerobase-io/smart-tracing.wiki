@@ -21,12 +21,14 @@ Outcome: A way to integrate a safe and meaningful way that helps control a poten
 A way to integrate tests from facilities or labs into our systems.
 
 Outcome: ZB consumes test results as soon as known.
+----------------------------------------------  MVP Basic platform to trace
 
 ## Modeling/dashboard
 Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisations and dashboards. 
 
 ## No-Phone-holder flow
 Outcome: Sites, PHOs, test centres can print individual QRs
+-----------------------------------------------  MVP for Command and Control
 
 
 ## Other sprints/initiatives that will fit into above sprints
