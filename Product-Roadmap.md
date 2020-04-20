@@ -4,7 +4,7 @@ Any supporting docs, e.g., from Google Drive, should be linked in the epics in t
 
 **Core product backlog** (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
 
-**Hit #zerobase-product with any questions or if you notice that this page has not been updated in the last 7 days.**
+**Hit #zerobase-product in slack or colm@zerobase.io  with any questions or if you notice that this page has not been updated in the last 7 days.**
 
 ## ~Manchester Goal~ (DONE)
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
