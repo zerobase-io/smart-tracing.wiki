@@ -1,11 +1,10 @@
-This is our basic roadmap - this reflects current direction.
-Each headline item refers to one or more epics in the product backlog below.
-ANy supporting docs should be linked in the epics in the product backlog. 
+This is our basic roadmap - this reflects the current strategic direction of the Zerobase tracing platform.
+Each headline goal refers to one or more major collections of work, called epics, in the product backlog below.
+Any supporting docs, e.g., from Google Drive, should be linked in the epics in the product backlog.
 
+**Core product backlog** (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
 
-Core product backlog (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
-
-Hit #zerobase-product with any questions!
+**Hit #zerobase-product with any questions or if you notice that this page has not been updated in the last 7 days.**
 
 ## ~Manchester Goal~ (DONE)
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
@@ -15,19 +14,20 @@ Outcome verified we can sign up businesses and measure compliance from individua
 An individual can report test results or symptoms + internal reporting
 
 Outcome: People can report their symptoms or test results so that individuals can be potentially notified
+TODO(Product): Fill out with 2-3 more sentences about basic flow and rationale.
 
 ## Notification Goal
-A way to safely communicate exposures via Public Health officials
-Automatic notifications and managed
+A way to safely communicate exposures via Public Health officials.
+Automatic notifications and managed.
 
 Outcome: A way to integrate a safe and meaningful way that helps control a potential outbreak when a person has been infected and has had interactions. 
 
 ## Test Facility Goal
 A way to integrate tests from facilities or labs into our systems.
-
 Outcome: ZB consumes test results as soon as known.
 
-----------------------------------------------  MVP Basic platform to trace
+
+### ----------------------------------------------  Everything above this comprises an MVP tracing platform
 
 ## Modeling/dashboard
 Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisations and dashboards. 
@@ -35,7 +35,7 @@ Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisati
 ## No-Phone-holder flow
 Outcome: Sites, PHOs, test centres can print individual QRs
 
------------------------------------------------  MVP for Command and Control
+### ----------------------------------------------  Everything above this comprises an MVP command & control platform
 
 
 ## Other sprints/initiatives that will fit into above sprints
