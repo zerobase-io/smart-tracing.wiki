@@ -27,7 +27,7 @@ A way to integrate tests from facilities or labs into our systems.
 Outcome: ZB consumes test results as soon as known.
 
 
-### ----------------------------------------------  Everything above this comprises an MVP tracing platform
+### ------------------ Everything above this comprises an MVP tracing platform ------------------
 
 ## Modeling/dashboard
 Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisations and dashboards. 
@@ -35,7 +35,7 @@ Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisati
 ## No-Phone-holder flow
 Outcome: Sites, PHOs, test centres can print individual QRs
 
-### ----------------------------------------------  Everything above this comprises an MVP command & control platform
+### ------------------ Everything above this comprises an MVP command & control platform ------------------
 
 
 ## Other sprints/initiatives that will fit into above sprints
