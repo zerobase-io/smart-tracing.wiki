@@ -33,7 +33,8 @@ Outcome: ZB consumes test results as soon as known.
 Presentation of results to PHO/ Modeling by PHOs 'what if' , spatial visualisations and dashboards. 
 
 ## No-Phone-holder flow
-Outcome: Sites, PHOs, test centres can print individual QRs
+
+Outcome: An individual can be traced with a printed QR by being scanned at a site or testing facility. They can receive non-personal communication on-scan. Sites, PHOs, test centres can print individual QRs for Individuals. 
 
 ### ------- Goals above comprise an MVP command & control platform -------
 
