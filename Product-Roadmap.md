@@ -1,3 +1,8 @@
+This is our basic roadmap - this reflects current direction.
+Each headline item refers to one or more epics in the product backlog below.
+ANy supporting docs should be linked in the epics in the product backlog. 
+
+
 Core product backlog (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
 
 Hit #zerobase-product with any questions!
