@@ -11,10 +11,11 @@ Sites (stores) can be signed up, receive QR codes and welcome pack + Internal re
 Outcome verified we can sign up businesses and measure compliance from individuals
 
 ## Self Declaration Goal (ONGOING)
-An individual can report test results or symptoms + internal reporting
+An individual can report test results or symptoms + internal reporting. SD provides warm data (as opposed to confirmed tests) to reporting so that PHOs can assess whether an increase in symptomatic reporting correlates to potential outbreaks. 
 
-Outcome: People can report their symptoms or test results so that individuals can be potentially notified
-TODO(Product): Fill out with 2-3 more sentences about basic flow and rationale.
+Outcome: People can report their symptoms or test results so that individuals can be potentially notified and PHOs can report on it to take appropriate action
+
+ 
 
 ## Notification Goal
 A way to safely communicate exposures via Public Health officials.
