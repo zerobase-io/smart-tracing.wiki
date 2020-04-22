@@ -1,5 +1,7 @@
 This is our basic roadmap - this reflects the current strategic direction of the Zerobase tracing platform.
-Each headline goal refers to one or more major collections of work, called epics, in the product backlog below.
+* Each headline is a product goal that enables functionality.
+* Each goal is made up of Epics - large sets of work. 
+* Epics can be found in our product backlog. These are broken down into stories on the Front End and Back-end boards.
 Any supporting docs, e.g., from Google Drive, should be linked in the epics in the product backlog.
 
 **Core product backlog** (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
