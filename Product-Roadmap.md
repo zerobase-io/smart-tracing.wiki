@@ -1,8 +1,8 @@
 This is our simple, text roadmap. 
 It reflects the current strategic direction of the Zerobase tracing community.
 
-* Each headline is a product **GOAL **that releases a level of key functionality when complete.
-* Each goal is made up of **Epics **defined in the product backlog. Epics are chunks of work that make sense being together. See list of [epics](https://github.com/zerobase-io/smart-tracing/issues?q=label%3Aepic+project%3Azerobase-io%2F5)
+* Each headline is a product **GOAL ** that releases a level of key functionality when complete.
+* Each goal is made up of **Epics ** defined in the product backlog. Epics are chunks of work that make sense being together. See list of [epics](https://github.com/zerobase-io/smart-tracing/issues?q=label%3Aepic+project%3Azerobase-io%2F5)
 * Epics are made up of **User Stories**.  These are broken down into stories on the Front End and Back-end boards.
 Any supporting docs, e.g., from Google Drive, should be linked in the epics in the product backlog.
 
