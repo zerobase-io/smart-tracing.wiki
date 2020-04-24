@@ -1,10 +1,13 @@
-This is our basic roadmap - this reflects the current strategic direction of the Zerobase tracing platform.
-* Each headline is a product goal that enables critical functionality.
-* Each goal is made up of Epics - large sets of work. 
-* Epics can be found in our product backlog. These are broken down into stories on the Front End and Back-end boards.
+This is our simple, text roadmap. 
+It reflects the current strategic direction of the Zerobase tracing community.
+
+* Each headline is a product **GOAL **that releases a level of key functionality when complete.
+* Each goal is made up of **Epics **defined in the product backlog. Epics are chunks of work that make sense being together. See list of [epics](https://github.com/zerobase-io/smart-tracing/issues?q=label%3Aepic+project%3Azerobase-io%2F5)
+* Epics are made up of **User Stories**.  These are broken down into stories on the Front End and Back-end boards.
 Any supporting docs, e.g., from Google Drive, should be linked in the epics in the product backlog.
 
 **Core product backlog** (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
+
 
 **Hit #zerobase-product in slack or colm@zerobase.io  with any questions or if you notice that this page has not been updated in the last 7 days.**
 
@@ -18,7 +21,6 @@ An individual can report test results or symptoms + internal reporting. SD provi
 Outcome: People can report their symptoms or test results so that individuals can be potentially notified and PHOs can report on it to take appropriate action
 
  
-
 ## Notification Goal
 A way to safely communicate exposures via Public Health officials.
 Automatic notifications and managed.
