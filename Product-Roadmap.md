@@ -45,8 +45,8 @@ Outcome: An individual can be traced with a printed QR by being scanned at a sit
 
 
 ## Other sprints/initiatives that will fit into above sprints
- * Localization, 
-* Dependent (Non phone-holder flow)
+ * Localization
+* API to bring in external data from third-party sources.
 * Admin dashboard
 * PHO dashboard
 * PHO notification control
@@ -57,7 +57,7 @@ Outcome: An individual can be traced with a printed QR by being scanned at a sit
 * functional redundancy, 
 * enhanced training materials, 
 * chatbot support
-*  Basic level of prediction
+* Basic level of prediction
 
 
  
