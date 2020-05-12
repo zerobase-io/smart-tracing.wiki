@@ -4,12 +4,12 @@ It reflects the current strategic direction of the Zerobase tracing community.
 * Each headline is a product **GOAL ** that releases a level of key functionality when complete.
 * Each goal is made up of **Epics ** defined in the product backlog. Epics are chunks of work that make sense being together. See list of [epics](https://github.com/zerobase-io/smart-tracing/issues?q=label%3Aepic+project%3Azerobase-io%2F5)
 * Epics are made up of **User Stories**.  These are broken down into stories on the Front End and Back-end boards.
-Any supporting docs, e.g., from Google Drive, should be linked in the epics in the product backlog.
+Any supporting docs and a list of who is working on what should be linked in the epics in the product backlog.
 
 **Core product backlog** (product and engineering task list, gives more detail): https://github.com/orgs/zerobase-io/projects/5
 
 
-**Hit #zerobase-product in slack or colm@zerobase.io  with any questions or if you notice that this page has not been updated in the last 7 days.**
+**Hit #zerobase-product in slack with any questions or if you notice that this page has not been updated in the last 7 days.**
 
 ## ~Manchester Goal~ (DONE)
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
