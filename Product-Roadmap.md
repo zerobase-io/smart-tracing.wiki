@@ -15,10 +15,14 @@ Any supporting docs, e.g., from Google Drive, should be linked in the epics in t
 Sites (stores) can be signed up, receive QR codes and welcome pack + Internal reporting to measure conversion
 Outcome verified we can sign up businesses and measure compliance from individuals
 
+### Where is documentation on and results from this? Where can someone read more on this?
+
 ## Self Declaration Goal (ONGOING)
 An individual can report test results or symptoms + internal reporting. SD provides warm data (as opposed to confirmed tests) to reporting so that PHOs can assess whether an increase in symptomatic reporting correlates to potential outbreaks. 
 
 Outcome: People can report their symptoms or test results so that individuals can be potentially notified and PHOs can report on it to take appropriate action
+
+###This is Legacy Epic 84. Current state: work being done on this is in questionable state. Question: do we need to start from scratch? Question: Where is the user research about individuals and site owners, their constraints, business goals?
 
  
 ## Notification Goal
@@ -26,6 +30,8 @@ A way to safely communicate exposures via Public Health officials.
 Automatic notifications and managed.
 
 Outcome: A way to integrate a safe and meaningful way that helps control a potential outbreak when a person has been infected and has had interactions. 
+
+###Question: What do we know about this? Where can one read documentation, research? Who was or is working on this? Where could one find out?
 
 ## Test Facility Goal
 A way to integrate tests from facilities or labs into our systems.
