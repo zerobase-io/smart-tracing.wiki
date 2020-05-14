@@ -2,7 +2,7 @@
 
 Zerobase is in a period of transition as we develop an understanding as to our primary strengths and use cases. When we began working on Zerobase, we were targeting whole-community, standalone deployments. However, as Covid has evolved and we've learned about common aspects of community digital response, what is clear to us is that we should position Zerobase slightly differently, using the technology and materials we've developed to help put our system to use as effectively as possible.
 
-To this end, there are three major areas of product and design development that we should focus on. They are overlapping, but each a self-contained project with a huge upside.
+To this end, there are three major areas of product and design development that we should focus on. They are overlapping, but each is a self-contained project with a huge upside.
 
 1. **Collaboration with other apps and systems.** As powerful as Zerobase is, no single technology will be enough to eliminate COVID-19. Zerobase should be a key member of the eventual multimodal constellation of solutions that will be needed to contain the virus. As such, Zerobase’s QR-based API framework can be designed to integrate seamlessly into any contact tracing system or app that is widely deployed in an area, augmenting a community’s response in two critical ways. First, it pushes a system to 100% inclusiveness, because everyone–not just those with the most advanced smartphones–can be protected. Second, it enhances the app’s effectiveness with Zerobase’s machine learning models that go beyond simple proximity sensing and provide actionable predictive insight to community officials. 
      
