@@ -16,9 +16,7 @@ To contain COVID-19, communities must enact both effective tracing and testing m
 We have developed a simple and effective tracing solution that is ready for deployment in any community. Here’s how it works:
 
 Paper printouts with unique Zerobase QR codes are posted at the entrances of high-risk touchpoints like grocery stores, restaurants, doctor's offices, and churches.
-People entering a touchpoint scan the code (for most people, this is as simple as pointing their phone’s camera at the sign- it takes 3 seconds, with no app installation required). Here is an example code that you can scan right now:
-
-[https://drive.google.com/open?id=185Nj4zc9X5T7bmuDMG6jdhbRe55J5N4d](https://drive.google.com/open?id=185Nj4zc9X5T7bmuDMG6jdhbRe55J5N4d)
+People entering a touchpoint scan the code (for most people, this is as simple as pointing their phone’s camera at the sign- it takes 3 seconds, with no app installation required).
 
 Zerobase’s tracing technology anonymously analyzes community networks of interaction to identify people who visited the same place at roughly the same time.
 If an individual tests positive for COVID-19, public health officials can use Zerobase to direct anyone who has been in their presence to self-quarantine and/or get tested.
