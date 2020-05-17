@@ -1,3 +1,5 @@
+# This is stale, please see Slack for current team!
+
 # Our Team
 Looking to get in touch, or to know who's in charge of what? We've got you covered.
 
