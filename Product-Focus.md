@@ -1,3 +1,5 @@
+As of: May 15, 2020
+
 ## Zerobase Product and Design Reorganization
 
 Zerobase is in a period of transition as we develop an understanding as to our primary strengths and use cases. When we began working on Zerobase, we were targeting whole-community, standalone deployments. However, as Covid has evolved and we've learned about common aspects of community digital response, what is clear to us is that we should position Zerobase slightly differently, using the technology and materials we've developed to help put our system to use as effectively as possible.
