@@ -1,4 +1,3 @@
-# This is stale!
 
 ## Backend
 * Kotlin/Dropwizard
