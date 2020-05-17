@@ -1,18 +1,15 @@
-# This is stale! TODO: Update it!
+# This is stale!
 
 ## Backend
 * Kotlin/Dropwizard
-* Neo4j
-* Typescript
-* Node.js/Express
-* Firebase
-* Heroku
-* Docker
+* AWS Neptune
+* React
+* AWS DynamoDB
 
 ## Frontend
-* HTML
+* HTML/CSS
 * JavaScript
-* Typescript
+* React
 
-## iOS/Android
-* Dart/Flutter
+## Infrastructure
+* AWS EC2, Lambdas, SES, GitHub Actions
